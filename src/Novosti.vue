@@ -1,0 +1,3 @@
+<template>
+    Novosti
+</template>
